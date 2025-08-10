@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+/.pnp
+.pnp.js
+
+# Vite build output
+dist/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# VSCode settings folder
+.vscode/
+
+# TypeScript cache files
+*.tsbuildinfo
+
+# Mac OS system files
+.DS_Store
+
+# NPM package lock files
+package-lock.json
+yarn.lock
+
+# Editor directories and files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional: coverage folder if you use test coverage tools
+coverage/
+
+# Optional: temporary files
+*.tmp
+*.temp
+
+# Optional: build artifacts
+build/
